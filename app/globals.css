@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  /* Fonts loaded via next/font/google in app/layout.js */
+  --font-sans: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+  --font-inter: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-manrope: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+
+  /* Brand & primary tokens from Figma */
+  --color-brand: #e51a4b;
+  --color-brand-hover: #cc1541;
+  --color-brand-crimson: #e41d25;
+  --color-primary: #0095da;
+
+  /* Text colors */
+  --color-ink: #32353b;
+  --color-ink-strong: #070a0f;
+  --color-ink-dark: #111111;
+  --color-ink-body: #222222;
+  --color-ink-muted: #717171;
+  --color-ink-subtle: #a0a1a1;
+
+  /* Light & dark surfaces */
+  --color-surface: #ffffff;
+  --color-surface-soft: #f7f8f8;
+  --color-surface-warm: #f4f2f1;
+  --color-surface-cool: #eff4f7;
+  --color-surface-gray: #ebebeb;
+  --color-surface-faq: #faf9f9;
+  --color-surface-card: #fffdfb;
+  --color-dark: #0b1310;
+  --color-dark-card: #0c1411;
+  --color-dark-deep: #00060d;
+  --color-maroon-start: #1c0309;
+  --color-maroon-end: #820f2b;
+
+  /* Status & borders */
+  --color-success: #198838;
+  --color-border: #d9d9d9;
+  --color-border-soft: #ebe6e6;
+  --color-border-muted: #dddddd;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-surface);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
